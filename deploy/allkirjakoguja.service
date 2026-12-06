@@ -1,0 +1,17 @@
+[Unit]
+Description=allkirjakoguja (allkirjakoguja.indoorsman.ee)
+After=network-online.target
+Wants=network-online.target
+
+[Service]
+User=allkirjakoguja
+Group=allkirjakoguja
+WorkingDirectory=/home/allkirjakoguja/app
+EnvironmentFile=/home/allkirjakoguja/app/.env
+# one process: the in-memory channel layer is per-process
+ExecStart=/home/allkirjakoguja/app/.venv/bin/uvicorn allkirjakoguja.asgi:application --host 127.0.0.1 --port 8002 --proxy-headers --forwarded-allow-ips 127.0.0.1
+Restart=on-failure
+RestartSec=5
+
+[Install]
+WantedBy=multi-user.target

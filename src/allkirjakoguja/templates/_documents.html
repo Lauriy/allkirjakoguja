@@ -1,0 +1,10 @@
+{% load i18n %}
+<h2>{% translate 'Documents' %}</h2>
+<ul>
+    {% for name in documents %}
+        <li><a href="{% url 'download_document' envelope.pk name %}" download>{{ name }}</a></li>
+    {% endfor %}
+</ul>
+<h2 id="signatures-heading">{% translate 'Signatures' %}</h2>
+<div id="signers" aria-live="polite" aria-labelledby="signatures-heading"
+     data-envelope="{{ envelope.pk }}" data-url="{% url 'signers' envelope.pk %}">{% include '_signers.html' %}</div>

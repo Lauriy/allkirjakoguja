@@ -1,0 +1,290 @@
+# SOME DESCRIPTIVE TITLE.
+# Copyright (C) YEAR THE PACKAGE'S COPYRIGHT HOLDER
+# This file is distributed under the same license as the PACKAGE package.
+# FIRST AUTHOR <EMAIL@ADDRESS>, YEAR.
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: PACKAGE VERSION\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-12-06 16:56+0200\n"
+"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
+"Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
+"Language-Team: LANGUAGE <LL@li.org>\n"
+"Language: \n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+
+#: .\src\allkirjakoguja\models.py:21
+msgid "title"
+msgstr "pealkiri"
+
+#: .\src\allkirjakoguja\models.py:39
+msgid "ID-card on this page"
+msgstr "ID-kaardiga sellel lehel"
+
+#: .\src\allkirjakoguja\models.py:40
+msgid "uploaded container"
+msgstr "üleslaaditud konteiner"
+
+#: .\src\allkirjakoguja\settings.py:67
+msgid "Estonian"
+msgstr "eesti"
+
+#: .\src\allkirjakoguja\settings.py:67
+msgid "Russian"
+msgstr "vene"
+
+#: .\src\allkirjakoguja\settings.py:67
+msgid "English"
+msgstr "inglise"
+
+#: .\src\allkirjakoguja\templates\_documents.html:2
+#: .\src\allkirjakoguja\templates\home.html:9 .\src\allkirjakoguja\views.py:64
+msgid "Documents"
+msgstr "Dokumendid"
+
+#: .\src\allkirjakoguja\templates\_documents.html:8
+msgid "Signatures"
+msgstr "Allkirjad"
+
+#: .\src\allkirjakoguja\templates\_signers.html:2
+#, python-format
+msgid "%(counter)s signature"
+msgid_plural "%(counter)s signatures"
+msgstr[0] "%(counter)s allkiri"
+msgstr[1] "%(counter)s allkirja"
+
+#: .\src\allkirjakoguja\templates\base.html:7
+#: .\src\allkirjakoguja\templates\home.html:4
+msgid "Signature collector"
+msgstr "Allkirjakoguja"
+
+#: .\src\allkirjakoguja\templates\base.html:12
+msgid "Language"
+msgstr "Keel"
+
+#: .\src\allkirjakoguja\templates\base.html:20
+msgid "Change language"
+msgstr "Vaheta keelt"
+
+#: .\src\allkirjakoguja\templates\envelope.html:8
+msgid "Sign with ID-card"
+msgstr "Allkirjasta ID-kaardiga"
+
+#: .\src\allkirjakoguja\templates\envelope.html:9
+msgid "Needs the ID-card software from id.ee and a card reader."
+msgstr "Vaja on id.ee ID-tarkvara ja kaardilugejat."
+
+#: .\src\allkirjakoguja\templates\envelope.html:12
+msgid "Sign"
+msgstr "Allkirjasta"
+
+#: .\src\allkirjakoguja\templates\envelope.html:15
+msgid "Sign in DigiDoc4 (ID-card, Mobile-ID, Smart-ID)"
+msgstr "Allkirjasta DigiDoc4-s (ID-kaart, Mobiil-ID, Smart-ID)"
+
+#: .\src\allkirjakoguja\templates\envelope.html:17
+msgid "Download the container"
+msgstr "Laadi konteiner alla"
+
+#: .\src\allkirjakoguja\templates\envelope.html:18
+msgid "Open it in <a href=\"https://www.id.ee/\">DigiDoc4</a> and sign."
+msgstr "Ava see <a href=\"https://www.id.ee/\">DigiDoc4</a>-s ja allkirjasta."
+
+#: .\src\allkirjakoguja\templates\envelope.html:19
+msgid ""
+"Do not make a new container from the document files: its signature would not "
+"fit here."
+msgstr "Ära tee dokumendifailidest uut konteinerit: selle allkiri siia ei sobi."
+
+#: .\src\allkirjakoguja\templates\envelope.html:22
+msgid "Upload the signed container"
+msgstr "Laadi allkirjastatud konteiner üles"
+
+#: .\src\allkirjakoguja\templates\envelope.html:24
+msgid "Upload"
+msgstr "Laadi üles"
+
+#: .\src\allkirjakoguja\templates\home.html:5
+msgid ""
+"Upload the documents to be signed. You will get a private management page "
+"and a link to send to the signers."
+msgstr "Laadi üles allkirjastatavad dokumendid. Saad privaatse halduslehe ja lingi, mille allkirjastajatele saata."
+
+#: .\src\allkirjakoguja\templates\home.html:7
+msgid "Title"
+msgstr "Pealkiri"
+
+#: .\src\allkirjakoguja\templates\home.html:11
+msgid "Up to 10 files, 20 MB in total. They can not be changed later."
+msgstr "Kuni 10 faili, kokku kuni 20 MB. Hiljem neid muuta ei saa."
+
+#: .\src\allkirjakoguja\templates\home.html:12
+msgid "Start collecting signatures"
+msgstr "Alusta allkirjade kogumist"
+
+#: .\src\allkirjakoguja\templates\owner.html:7
+msgid "Links"
+msgstr "Lingid"
+
+#: .\src\allkirjakoguja\templates\owner.html:8
+msgid "Send this link to the signers:"
+msgstr "Saada see link allkirjastajatele:"
+
+#: .\src\allkirjakoguja\templates\owner.html:10
+#: .\src\allkirjakoguja\templates\owner.html:13
+msgid "Copied"
+msgstr "Kopeeritud"
+
+#: .\src\allkirjakoguja\templates\owner.html:10
+#: .\src\allkirjakoguja\templates\owner.html:13
+msgid "Copy"
+msgstr "Kopeeri"
+
+#: .\src\allkirjakoguja\templates\owner.html:11
+msgid "This management page (keep it to yourself, it works on any device):"
+msgstr "See halduslehekülg (hoia endale, töötab igas seadmes):"
+
+#: .\src\allkirjakoguja\templates\owner.html:17
+msgid "Download the signed container"
+msgstr "Laadi alla allkirjastatud konteiner"
+
+#: .\src\allkirjakoguja\templates\owner.html:19
+msgid "Delete"
+msgstr "Kustutamine"
+
+#: .\src\allkirjakoguja\templates\owner.html:21
+msgid ""
+"Documents can not be changed. To fix a mistake, delete this collection and "
+"start a new one."
+msgstr "Dokumente muuta ei saa. Vea parandamiseks kustuta see kogumine ja alusta uut."
+
+#: .\src\allkirjakoguja\templates\owner.html:23
+msgid "Yes, delete the documents and all signatures"
+msgstr "Jah, kustuta dokumendid ja kõik allkirjad"
+
+#: .\src\allkirjakoguja\templates\owner.html:24
+msgid "Delete collection"
+msgstr "Kustuta kogumine"
+
+#: .\src\allkirjakoguja\views.py:21
+msgid "This is not a signature container (.asice)."
+msgstr "See ei ole allkirjakonteiner (.asice)."
+
+#: .\src\allkirjakoguja\views.py:22
+msgid "Add 1–10 documents, up to 20 MB in total, with different file names."
+msgstr "Lisa 1–10 dokumenti, kokku kuni 20 MB, erinevate failinimedega."
+
+#: .\src\allkirjakoguja\views.py:24
+msgid ""
+"This is not the container from this page. Download the container here, sign "
+"it in DigiDoc4 without adding or changing files, and upload it."
+msgstr "See pole selle lehe konteiner. Laadi konteiner siit alla, allkirjasta see DigiDoc4-s faile lisamata ega muutmata ja laadi üles."
+
+#: .\src\allkirjakoguja\views.py:27
+msgid "The container has no new signatures."
+msgstr "Konteineris pole uusi allkirju."
+
+#: .\src\allkirjakoguja\views.py:28
+#, python-format
+msgid "The signature is not valid: %(detail)s"
+msgstr "Allkiri ei kehti: %(detail)s"
+
+#: .\src\allkirjakoguja\views.py:29
+#, python-format
+msgid "%(detail)s has already signed."
+msgstr "%(detail)s on juba allkirjastanud."
+
+#: .\src\allkirjakoguja\views.py:30
+#, python-format
+msgid "This card can not be used for signing: %(detail)s"
+msgstr "Selle kaardiga ei saa allkirjastada: %(detail)s"
+
+#: .\src\allkirjakoguja\views.py:31
+#, python-format
+msgid "Signing failed: %(detail)s"
+msgstr "Allkirjastamine ebaõnnestus: %(detail)s"
+
+#: .\src\allkirjakoguja\views.py:32
+msgid "Signing took too long, please try again."
+msgstr "Allkirjastamine võttis liiga kaua aega, proovi uuesti."
+
+#: .\src\allkirjakoguja\views.py:35
+msgid "Follow the instructions of the ID-card software…"
+msgstr "Järgi ID-tarkvara juhiseid…"
+
+#: .\src\allkirjakoguja\views.py:36 .\src\allkirjakoguja\views.py:147
+msgid "Signed, thank you!"
+msgstr "Allkirjastatud, aitäh!"
+
+#: .\src\allkirjakoguja\views.py:38
+msgid ""
+"The Web eID browser extension is missing or disabled. Install the ID-card "
+"software from id.ee."
+msgstr "Web eID brauserilaiendus puudub või on välja lülitatud. Paigalda ID-tarkvara aadressilt id.ee."
+
+#: .\src\allkirjakoguja\views.py:40
+msgid "The ID-card software is not installed or is outdated."
+msgstr "ID-tarkvara pole paigaldatud või on aegunud."
+
+#: .\src\allkirjakoguja\views.py:41
+msgid "Signing was cancelled."
+msgstr "Allkirjastamine katkestati."
+
+#: .\src\allkirjakoguja\views.py:42 .\src\allkirjakoguja\views.py:43
+msgid "Signing timed out."
+msgstr "Allkirjastamise aeg sai otsa."
+
+#: .\src\allkirjakoguja\views.py:44
+msgid "Signing needs a secure (https) connection."
+msgstr "Allkirjastamiseks on vaja turvalist (https) ühendust."
+
+#: .\src\allkirjakoguja\views.py:45
+msgid "Is the ID-card in the reader?"
+msgstr "Kas ID-kaart on lugejas?"
+
+#: .\src\allkirjakoguja\views.py:46
+msgid "Something went wrong, please try again."
+msgstr "Midagi läks valesti, proovi uuesti."
+
+#: .\src\allkirjakoguja\views.py:70
+msgid ""
+"Collection created. Save this page's address: it is the only way back here."
+msgstr "Kogumine on loodud. Salvesta selle lehe aadress: ainult selle kaudu saad siia tagasi."
+
+#: .\src\allkirjakoguja\views.py:94
+msgid "Tick the box to confirm deleting."
+msgstr "Kustutamise kinnitamiseks tee linnuke."
+
+#: .\src\allkirjakoguja\views.py:97
+msgid "The collection and its documents were deleted."
+msgstr "Kogumine ja selle dokumendid kustutati."
+
+#: .\src\allkirjakoguja\views.py:140
+msgid "Choose the signed container file."
+msgstr "Vali allkirjastatud konteineri fail."
+
+#~ msgid ""
+#~ "The documents in your container differ from the ones here. Download the "
+#~ "container again and re-sign."
+#~ msgstr ""
+#~ "Sinu konteineri dokumendid erinevad siinsetest. Laadi konteiner uuesti "
+#~ "alla ja allkirjasta uuesti."
+
+#~ msgid "Nobody has signed yet."
+#~ msgstr "Keegi pole veel allkirjastanud."
+
+#~ msgid "New document"
+#~ msgstr "Uus dokument"
+
+#~ msgid "Create"
+#~ msgstr "Loo"
+
+#~ msgid "Nothing yet."
+#~ msgstr "Veel pole midagi."
+
+#~ msgid "Add at least one document; file names must be unique."
+#~ msgstr "Lisa vähemalt üks dokument; failinimed peavad olema erinevad."

@@ -1,0 +1,26 @@
+{% extends 'base.html' %}
+{% load i18n %}
+{% block title %}{{ envelope.title }}{% endblock %}
+{% block content %}
+    <h1>{{ envelope.title }}</h1>
+
+    <h2>{% translate 'Links' %}</h2>
+    <p><label for="signer-url">{% translate 'Send this link to the signers:' %}</label><br>
+        <input id="signer-url" type="url" value="{{ signer_url }}" readonly size="60">
+        <button type="button" data-copy="signer-url" data-copied="{% translate 'Copied' %}">{% translate 'Copy' %}</button></p>
+    <p><label for="owner-url">{% translate 'This management page (keep it to yourself, it works on any device):' %}</label><br>
+        <input id="owner-url" type="url" value="{{ owner_url }}" readonly size="60">
+        <button type="button" data-copy="owner-url" data-copied="{% translate 'Copied' %}">{% translate 'Copy' %}</button></p>
+    <p role="status" id="copy-status"></p>
+
+    {% include '_documents.html' %}
+    <p><a href="{% url 'download_container' envelope.pk %}">{% translate 'Download the signed container' %}</a></p>
+
+    <h2>{% translate 'Delete' %}</h2>
+    <form method="post" action="{% url 'owner_delete' envelope.owner_token %}">{% csrf_token %}
+        <p>{% translate 'Documents can not be changed. To fix a mistake, delete this collection and start a new one.' %}</p>
+        <p><input id="confirm" type="checkbox" name="confirm" value="yes" required>
+            <label for="confirm">{% translate 'Yes, delete the documents and all signatures' %}</label></p>
+        <button>{% translate 'Delete collection' %}</button>
+    </form>
+{% endblock %}

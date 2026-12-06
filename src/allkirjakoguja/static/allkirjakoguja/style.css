@@ -1,0 +1,5 @@
+body { max-width: 50rem; margin: 0 auto; padding: 0 1rem; font-family: system-ui, sans-serif; line-height: 1.5; }
+header { display: flex; justify-content: flex-end; gap: .5rem; }
+.error { color: #a00; }
+.success { color: #060; }
+input[type=url] { max-width: 100%; }

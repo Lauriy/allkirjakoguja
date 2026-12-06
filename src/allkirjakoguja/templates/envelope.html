@@ -1,0 +1,29 @@
+{% extends 'base.html' %}
+{% load i18n %}
+{% block title %}{{ envelope.title }}{% endblock %}
+{% block content %}
+    <h1>{{ envelope.title }}</h1>
+    {% include '_documents.html' %}
+
+    <h2>{% translate 'Sign with ID-card' %}</h2>
+    <p id="sign-help">{% translate 'Needs the ID-card software from id.ee and a card reader.' %}</p>
+    <button type="button" id="sign" aria-describedby="sign-help"
+            data-start="{% url 'web_sign_start' envelope.pk %}"
+            data-finish="{% url 'web_sign_finish' envelope.pk %}">{% translate 'Sign' %}</button>
+    <p id="sign-status" role="status"></p>
+
+    <h2>{% translate 'Sign in DigiDoc4 (ID-card, Mobile-ID, Smart-ID)' %}</h2>
+    <ol>
+        <li><a href="{% url 'download_container' envelope.pk %}">{% translate 'Download the container' %}</a></li>
+        <li>{% blocktranslate %}Open it in <a href="https://www.id.ee/">DigiDoc4</a> and sign.{% endblocktranslate %}
+            {% translate 'Do not make a new container from the document files: its signature would not fit here.' %}</li>
+        <li>
+            <form method="post" action="{% url 'upload' envelope.pk %}" enctype="multipart/form-data">{% csrf_token %}
+                <label for="container">{% translate 'Upload the signed container' %}</label>
+                <input id="container" type="file" name="container" accept=".asice,.bdoc" required>
+                <button>{% translate 'Upload' %}</button>
+            </form>
+        </li>
+    </ol>
+    {{ web_eid_messages|json_script:"web-eid-messages" }}
+{% endblock %}

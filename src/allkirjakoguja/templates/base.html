@@ -1,0 +1,30 @@
+{% load static i18n %}<!DOCTYPE html>
+{% get_current_language as LANGUAGE_CODE %}
+<html lang="{{ LANGUAGE_CODE }}"><head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width,initial-scale=1">
+    <link rel="stylesheet" href="{% static 'allkirjakoguja/style.css' %}">
+    <title>{% block title %}{% translate 'Signature collector' %}{% endblock %}</title>
+</head><body>
+<header>
+    <form action="{% url 'set_language' %}" method="post">{% csrf_token %}
+        <input name="next" type="hidden" value="{{ request.get_full_path }}">
+        <label for="language">{% translate 'Language' %}</label>
+        <select id="language" name="language">
+            {% get_available_languages as LANGUAGES %}
+            {% get_language_info_list for LANGUAGES as languages %}
+            {% for language in languages %}
+                <option value="{{ language.code }}" lang="{{ language.code }}"{% if language.code == LANGUAGE_CODE %} selected{% endif %}>{{ language.name_local }}</option>
+            {% endfor %}
+        </select>
+        <button>{% translate 'Change language' %}</button>
+    </form>
+</header>
+<main>
+    {% for message in messages %}
+        <p class="{{ message.tags }}" role="{% if message.level >= 40 %}alert{% else %}status{% endif %}">{{ message }}</p>
+    {% endfor %}
+    {% block content %}{% endblock %}
+</main>
+<script type="module" src="{% static 'allkirjakoguja/app.js' %}"></script>
+</body></html>

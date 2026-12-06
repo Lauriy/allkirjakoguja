@@ -1,0 +1,11 @@
+/.venv/
+/.idea/
+/uncommited_extras/
+/.env
+/media/
+*.sqlite3
+*.mo
+/data/
+__pycache__/
+/.pytest_cache/
+/.ruff_cache/

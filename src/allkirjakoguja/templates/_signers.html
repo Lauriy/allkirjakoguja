@@ -1,0 +1,7 @@
+{% load i18n %}
+<p>{% blocktranslate count counter=signers|length %}{{ counter }} signature{% plural %}{{ counter }} signatures{% endblocktranslate %}</p>
+{% if signers %}<ol>
+    {% for signer in signers %}
+        <li>{{ signer.name }}, <time datetime="{{ signer.signed_at|date:'c' }}">{{ signer.signed_at|date:"SHORT_DATETIME_FORMAT" }}</time></li>
+    {% endfor %}
+</ol>{% endif %}

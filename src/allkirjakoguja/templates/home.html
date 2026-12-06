@@ -1,0 +1,14 @@
+{% extends 'base.html' %}
+{% load i18n %}
+{% block content %}
+    <h1>{% translate 'Signature collector' %}</h1>
+    <p>{% translate 'Upload the documents to be signed. You will get a private management page and a link to send to the signers.' %}</p>
+    <form method="post" enctype="multipart/form-data">{% csrf_token %}
+        <p><label for="title">{% translate 'Title' %}</label><br>
+            <input id="title" name="title" required maxlength="200"></p>
+        <p><label for="documents">{% translate 'Documents' %}</label><br>
+            <input id="documents" type="file" name="documents" multiple required aria-describedby="documents-help"><br>
+            <small id="documents-help">{% translate 'Up to 10 files, 20 MB in total. They can not be changed later.' %}</small></p>
+        <button>{% translate 'Start collecting signatures' %}</button>
+    </form>
+{% endblock %}

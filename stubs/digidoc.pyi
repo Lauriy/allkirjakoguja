@@ -1,0 +1,33 @@
+class Conf:
+    @staticmethod
+    def init(conf: Conf) -> None: ...
+
+class DigiDocConf(Conf):
+    def __init__(self, cache: str) -> None: ...
+    def setTSUrl(self, url: str) -> None: ...  # noqa: N802
+    def setLogLevel(self, level: int) -> None: ...  # noqa: N802
+    def transfer(self) -> DigiDocConf: ...
+
+class ExternalSigner:
+    def __init__(self, certificate: bytes) -> None: ...
+    def setProfile(self, profile: str) -> None: ...  # noqa: N802
+
+class Signature:
+    def dataToSign(self) -> bytes: ...  # noqa: N802
+    def signatureMethod(self) -> str: ...  # noqa: N802
+    def signingCertificate(self) -> bytes: ...  # noqa: N802
+    def setSignatureValue(self, value: bytes) -> None: ...  # noqa: N802
+    def extendSignatureProfile(self, signer: ExternalSigner) -> None: ...  # noqa: N802
+
+class Signatures:
+    def __len__(self) -> int: ...
+    def __getitem__(self, index: int) -> Signature: ...
+
+class Container:
+    @staticmethod
+    def open(path: str) -> Container: ...
+    def prepareSignature(self, signer: ExternalSigner) -> Signature: ...  # noqa: N802
+    def signatures(self) -> Signatures: ...
+    def save(self) -> None: ...
+
+def initialize(app_name: str) -> None: ...
